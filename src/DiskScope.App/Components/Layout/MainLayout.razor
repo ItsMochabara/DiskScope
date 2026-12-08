@@ -1,3 +1,10 @@
-﻿@inherits LayoutComponentBase
+﻿@using DiskScope.App.Components.Elements
+@inherits LayoutComponentBase
 
-@Body
+<div class="app-layout">
+    <NavBar />
+
+    <main class="main-content">
+        @Body
+    </main>
+</div>
