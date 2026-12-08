@@ -2,6 +2,15 @@
 
 <h1>Drives</h1>
 
-@code {
+<button @onclick="ScanDrives" disabled="@IsScanning">
+    @(IsScanning ? "Scanning..." : "Scan Drives")
+</button>
 
+@foreach (var drive in DrivesList)
+{
+    <div>
+        <h3>@drive.Letter (@drive.Label)</h3>
+        <p>@drive.Used / @drive.Capacity</p>
+        <p>@drive.PercentageFull.ToString("F1")%</p>
+    </div>
 }
