@@ -72,7 +72,6 @@
 
     <ItemGroup>
       <ProjectReference Include="..\DiskScope.Core\DiskScope.Core.csproj" />
-      <ProjectReference Include="..\DiskScope.Infrastructure\DiskScope.Infrastructure.csproj" />
     </ItemGroup>
 
 

@@ -20,7 +20,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\DiskScope.Core\DiskScope.Core.csproj" />
-    <ProjectReference Include="..\..\src\DiskScope.Infrastructure\DiskScope.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
