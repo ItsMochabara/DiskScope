@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using DiskScope.Core.Interfaces;
+using DiskScope.Core.Services;
+using Microsoft.Extensions.Logging;
 
 namespace DiskScope.App;
 
@@ -15,6 +17,7 @@ public static class MauiProgram
 			});
 
 		builder.Services.AddMauiBlazorWebView();
+		builder.Services.AddScoped<IDriveService, DriveService>();
 
 #if DEBUG
 		builder.Services.AddBlazorWebViewDeveloperTools();
