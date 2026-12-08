@@ -1,24 +1,32 @@
+
 /* CSS for NavBar component */
 
 .sidebar {
     width: 240px;
     height: 100vh;
-    background: #FFFFFF;
-    border-right: 1px solid #E2E8F0;
+    box-sizing: border-box;
+    background: var(--color-surface);
+    border-right: 1px solid var(--color-border);
     display: flex;
     flex-direction: column;
     flex-shrink: 0;
+    overflow: hidden;
 }
 
 .sidebar-brand {
     padding: 24px 20px;
-    border-bottom: 1px solid #E2E8F0;
+    background: var(--color-primary);
+    border-bottom: 1px solid var(--color-primary-hover);
+    min-height: 72px;
+    display: flex;
+    align-items: center;
 }
 
 .brand-name {
-    font-size: 18px;
+    font-size: 20px;
     font-weight: 700;
-    color: #172033;
+    color: #FFFFFF;
+    letter-spacing: -0.4px;
 }
 
 .sidebar-nav {
@@ -28,36 +36,38 @@
     gap: 4px;
 }
 
-.nav-link {
-    padding: 10px 12px;
-    border-radius: 6px;
-    color: #64748B;
-    text-decoration: none;
-    font-size: 14px;
-    transition: background 0.15s, color 0.15s;
-}
+    /* Navigation links (Blazor NavLink) */
 
-    .nav-link:hover {
-        background: #F7F8FA;
-        color: #172033;
+    .sidebar-nav ::deep .nav-link {
+        padding: 10px 12px;
+        border-radius: 6px;
+        color: var(--color-text-secondary);
+        text-decoration: none;
+        font-size: 14px;
+        transition: background 0.15s, color 0.15s;
     }
 
-    .nav-link.active {
-        background: #DBEAFE;
-        color: #2563EB;
-        font-weight: 600;
-    }
+        .sidebar-nav ::deep .nav-link:hover {
+            background: var(--color-surface-hover);
+            color: var(--color-text-primary);
+        }
+
+        .sidebar-nav ::deep .nav-link.active {
+            background: var(--color-primary-light);
+            color: var(--color-primary);
+            font-weight: 600;
+        }
 
 .sidebar-footer {
     margin-top: auto;
     padding: 16px 20px;
-    border-top: 1px solid #E2E8F0;
+    border-top: 1px solid var(--color-border);
     display: flex;
     justify-content: space-between;
     font-size: 12px;
-    color: #64748B;
+    color: var(--color-text-secondary);
 }
 
 .version {
-    color: #94A3B8;
+    color: var(--color-text-muted);
 }

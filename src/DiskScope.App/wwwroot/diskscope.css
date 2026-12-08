@@ -1,0 +1,69 @@
+:root {
+    /* Brand */
+    --color-primary: #2563EB;
+    --color-primary-hover: #1D4ED8;
+    --color-primary-light: #DBEAFE;
+    /* Backgrounds */
+    --color-background: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-surface-hover: #F1F5F9;
+    /* Text */
+    --color-text-primary: #172033;
+    --color-text-secondary: #64748B;
+    --color-text-muted: #94A3B8;
+    /* Borders */
+    --color-border: #E2E8F0;
+    --color-border-strong: #CBD5E1;
+    /* Accents */
+    --color-teal: #0D9488;
+    --color-teal-light: #CCFBF1;
+    /* Status */
+    --color-success: #16A34A;
+    --color-success-light: #DCFCE7;
+    --color-warning: #D97706;
+    --color-warning-light: #FEF3C7;
+    --color-danger: #DC2626;
+    --color-danger-light: #FEE2E2;
+    --color-info: #2563EB;
+    --color-info-light: #DBEAFE;
+    /* Brand */
+    --color-primary: #2563EB;
+    --color-primary-hover: #1D4ED8;
+    --color-primary-light: #DBEAFE;
+    --color-brand-header: #2563EB;
+    --color-sidebar: #FFFFFF;
+
+    --font-family: 'Manrope', sans-serif;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+#app {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+html,
+body,
+button,
+input,
+select,
+textarea {
+    font-family: var(--font-family);
+}

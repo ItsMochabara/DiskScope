@@ -1,0 +1,146 @@
+/* CSS for Drives component */
+
+/* Drives page */
+.drives-page {
+    min-height: 100%;
+    padding: 28px;
+    background: #F7F8FA;
+    color: #172033;
+}
+
+/* Header */
+.drives-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+    .drives-header h1 {
+        margin: 0;
+        font-size: 26px;
+        font-weight: 650;
+        letter-spacing: -0.6px;
+        color: #172033;
+    }
+
+/* Scan button */
+.scan-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 16px;
+    background: #2563EB;
+    color: #FFFFFF;
+    border: 1px solid #2563EB;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+    .scan-button:hover {
+        background: #1D4ED8;
+        border-color: #1D4ED8;
+    }
+
+    .scan-button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+/* Drive collection */
+.drive-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Drive card */
+.drive-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 20px;
+    transition: border-color 0.15s ease;
+}
+
+    .drive-card:hover {
+        border-color: #CBD5E1;
+    }
+
+/* Drive heading */
+.drive-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.drive-name {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+    color: #172033;
+}
+
+/* Capacity information */
+.drive-capacity {
+    margin-bottom: 12px;
+    color: #64748B;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+/* Progress track */
+.drive-progress {
+    width: 100%;
+    height: 8px;
+    overflow: hidden;
+    background: #E2E8F0;
+    border-radius: 999px;
+}
+
+.drive-progress-bar {
+    height: 100%;
+    background: #2563EB;
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}
+
+    /* Optional secondary accent */
+    .drive-progress-bar.low-usage {
+        background: #0D9488;
+    }
+
+/* Usage percentage */
+.drive-usage {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.drive-usage-percentage {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2563EB;
+}
+
+    .drive-usage-percentage.low-usage {
+        color: #0D9488;
+    }
+
+/* Responsive */
+@media (max-width: 600px) {
+    .drives-page {
+        padding: 16px;
+    }
+
+    .drive-card {
+        padding: 16px;
+    }
+}

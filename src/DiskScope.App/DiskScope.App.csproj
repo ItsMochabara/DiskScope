@@ -78,6 +78,11 @@
     <ItemGroup>
         <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260529003" />
     </ItemGroup>
+
+
+    <ItemGroup>
+      <Folder Include="wwwroot\fonts\" />
+    </ItemGroup>
 </Project>
 
 
