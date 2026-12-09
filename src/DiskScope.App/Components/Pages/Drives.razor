@@ -1,16 +1,53 @@
 ﻿@page "/drives"
 
-<h1>Drives</h1>
+<div class="drives-page">
 
-<button @onclick="ScanDrives" disabled="@IsScanning">
-    @(IsScanning ? "Scanning..." : "Scan Drives")
-</button>
+    <div class="drives-header">
+        <h1>Drives</h1>
 
-@foreach (var drive in DrivesList)
-{
-    <div>
-        <h3>@drive.Letter (@drive.Label)</h3>
-        <p>@drive.Used / @drive.Capacity</p>
-        <p>@drive.PercentageFull.ToString("F1")%</p>
+        <button class="scan-button"
+                @onclick="ScanDrives"
+                disabled="@IsScanning">
+            @(IsScanning ? "Scanning..." : "Scan Drives")
+        </button>
     </div>
-}
+
+    <div class="drive-list">
+
+        @foreach (var drive in DrivesList)
+        {
+            var isSystemDrive = drive.Letter.StartsWith("C:");
+
+            <div class="drive-card">
+
+                <div class="drive-card-header">
+                    <h3 class="drive-name">
+                        @drive.Letter (@drive.Label)
+                    </h3>
+                </div>
+
+                <div class="drive-capacity">
+                    @drive.Used.ToString("N0")
+                    /
+                    @drive.Capacity.ToString("N0")
+                    bytes
+                </div>
+
+                <div class="drive-progress">
+                    <div class="drive-progress-bar @(isSystemDrive ? "" : "low-usage")"
+                         style="width: @drive.PercentageFull%">
+                    </div>
+                </div>
+
+                <div class="drive-usage">
+                    <span class="drive-usage-percentage @(isSystemDrive ? "" : "low-usage")">
+                        @drive.PercentageFull.ToString("F1")% used
+                    </span>
+                </div>
+
+            </div>
+        }
+
+    </div>
+
+</div>
